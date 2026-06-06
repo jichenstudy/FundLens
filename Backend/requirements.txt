@@ -1,0 +1,15 @@
+flask==2.3.3
+flask-cors==4.0.0
+requests==2.31.0
+sqlalchemy>=2.0.25
+python-dotenv==1.0.0
+openai>=1.0.0
+tenacity
+curl_cffi>=0.5.0
+lxml>=4.9.0
+beautifulsoup4>=4.12.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+akshare>=1.16.0
+pandas>=2.0.0
+efinance>=0.5.0
